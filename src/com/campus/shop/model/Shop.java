@@ -1,4 +1,5 @@
 // Lab 3 - Task 1: move this file to src/com/campus/shop/model/
+package com.campus.shop.model;
 public class Shop {
     String name;
     Product[] items;
@@ -10,7 +11,7 @@ public class Shop {
         this.count = 0;
     }
 
-    boolean addProduct(Product p) {
+    public boolean addProduct(Product p) {
         if (count >= items.length) {
             return false;
         }
@@ -42,7 +43,7 @@ public class Shop {
         }
     }
 
-    void printSummary() {
+    public void printSummary() {
         System.out.println("Shop: " + name + " (" + count + " products)");
         System.out.println("Total stock value: " + totalStockValue() + " THB");
     }

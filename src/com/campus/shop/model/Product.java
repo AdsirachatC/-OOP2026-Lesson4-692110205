@@ -1,4 +1,5 @@
 // Lab 3 - Task 1: move this file to src/com/campus/shop/model/
+package com.campus.shop.model;
 public class Product {
     String code;
     String name;
@@ -9,7 +10,7 @@ public class Product {
     static int totalProducts = 0;
     int id;
 
-    static final double VAT = 0.07;
+    public static final double VAT = 0.07;
     static final int LOW_STOCK = 5;
     static final int MAX_STOCK = 500;
 
@@ -27,11 +28,11 @@ public class Product {
         this(code, name, price, 0, "General");
     }
 
-    void printInfo() {
+    public void printInfo() {
         System.out.println(code + " " + name + " - " + price + " THB (stock: " + stock + ")");
     }
 
-    double totalValue() {
+    public double totalValue() {
         return price * stock;
     }
 
@@ -49,11 +50,11 @@ public class Product {
         if (stock > MAX_STOCK) stock = MAX_STOCK;
     }
 
-    static int getTotalProducts() {
+    public static int getTotalProducts() {
         return totalProducts;
     }
 
-    static Product cheaper(Product a, Product b) {
+    public static Product cheaper(Product a, Product b) {
         if (b.price < a.price) return b;
         return a;
     }

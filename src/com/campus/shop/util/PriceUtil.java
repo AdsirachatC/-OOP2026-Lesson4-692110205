@@ -1,5 +1,8 @@
 // Lab 3 - Task 3: move this file to src/com/campus/shop/util/
 // A utility class: only static methods, and nobody can create an object.
+package com.campus.shop.util;
+
+import com.campus.shop.model.Product;
 public class PriceUtil {
     private PriceUtil() { }
 
