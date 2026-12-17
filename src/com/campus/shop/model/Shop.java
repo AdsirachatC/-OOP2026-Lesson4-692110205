@@ -5,7 +5,7 @@ public class Shop {
     Product[] items;
     int count;
 
-    Shop(String name) {
+    public Shop(String name) {
         this.name = name;
         this.items = new Product[5];
         this.count = 0;

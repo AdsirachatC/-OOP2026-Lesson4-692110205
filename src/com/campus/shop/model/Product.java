@@ -14,7 +14,7 @@ public class Product {
     static final int LOW_STOCK = 5;
     static final int MAX_STOCK = 500;
 
-    Product(String code, String name, double price, int stock, String category) {
+    public Product(String code, String name, double price, int stock, String category) {
         this.code = code;
         this.name = name;
         this.price = price;
@@ -24,7 +24,7 @@ public class Product {
         this.id = totalProducts;
     }
 
-    Product(String code, String name, double price) {
+    public Product(String code, String name, double price) {
         this(code, name, price, 0, "General");
     }
 
